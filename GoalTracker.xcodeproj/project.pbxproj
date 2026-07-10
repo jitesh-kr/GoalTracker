@@ -6,8 +6,13 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		69CC68F72FFC149700737A16 /* Gemini.md in Resources */ = {isa = PBXBuildFile; fileRef = 69CC68F62FFC148500737A16 /* Gemini.md */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXFileReference section */
 		69CC68E62FFBC05900737A16 /* GoalTracker.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = GoalTracker.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		69CC68F62FFC148500737A16 /* Gemini.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = Gemini.md; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -32,6 +37,7 @@
 		69CC68DD2FFBC05800737A16 = {
 			isa = PBXGroup;
 			children = (
+				69CC68F62FFC148500737A16 /* Gemini.md */,
 				69CC68E82FFBC05900737A16 /* GoalTracker */,
 				69CC68E72FFBC05900737A16 /* Products */,
 			);
@@ -109,6 +115,7 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				69CC68F72FFC149700737A16 /* Gemini.md in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -264,6 +271,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jitesh.GoalTracker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
@@ -296,6 +304,7 @@
 					"$(inherited)",
 					"@executable_path/../Frameworks",
 				);
+				MACOSX_DEPLOYMENT_TARGET = 26.0;
 				MARKETING_VERSION = 1.0;
 				PRODUCT_BUNDLE_IDENTIFIER = com.jitesh.GoalTracker;
 				PRODUCT_NAME = "$(TARGET_NAME)";
